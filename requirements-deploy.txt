@@ -1,0 +1,10 @@
+# Slim Linux-safe runtime requirements for cloud deployment (Streamlit Community Cloud / Docker)
+
+# Keep in sync with local .venv versions where compatible with Linux cloud hosts
+streamlit>=1.57,<2.0
+tensorflow>=2.18
+keras>=3.8
+numpy>=2.0
+pandas>=2.2
+pillow>=11.0
+scikit-learn>=1.6

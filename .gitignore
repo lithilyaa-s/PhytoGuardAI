@@ -1,0 +1,20 @@
+# Virtual environments & caches
+.venv/
+.keras_cache/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets & local env
+.env
+.streamlit/secrets.toml
+
+# Large raw/processed dataset folders (download from Kaggle: emmarex/plantdisease)
+data/raw/
+data/processed/train/
+data/processed/val/
+data/processed/test/
+
+# OS noise
+.DS_Store
+Thumbs.db

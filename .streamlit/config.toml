@@ -1,0 +1,65 @@
+[theme]
+base = "light"
+
+# Refined off-white & light-grey palette
+primaryColor = "#2B2D2F"
+backgroundColor = "#F7F6F3"
+secondaryBackgroundColor = "#ECECE8"
+textColor = "#1B1C1E"
+linkColor = "#2B2D2F"
+linkUnderline = true
+codeTextColor = "#2B2D2F"
+codeBackgroundColor = "#EAEAE5"
+borderColor = "#D8D7D2"
+
+# Muted editorial semantic accents (high contrast on off-white)
+greenColor = "#2E5E4E"
+orangeColor = "#9A5B25"
+redColor = "#8C2D2D"
+violetColor = "#5B4A78"
+blueColor = "#3B556B"
+grayColor = "#5C5E62"
+
+# Cohesive slate + muted botanical chart palettes
+chartCategoricalColors = ["#2B2D2F", "#4E6E62", "#6C7A89", "#8E9499", "#9A5B25", "#8C2D2D", "#5B4A78"]
+chartSequentialColors = ["#F2F2EE", "#E3E4E0", "#D0D2CD", "#B8BCB7", "#9CA29C", "#7F8680", "#636A65", "#494F4B", "#343936", "#1F2220"]
+
+# Subtle light-grey table styling
+dataframeBorderColor = "#D8D7D2"
+dataframeHeaderBackgroundColor = "#E6E6E1"
+dataframeHeaderTextColor = "#1B1C1E"
+
+# Professional editorial typography
+font = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+headingFont = "Newsreader:https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+baseFontWeight = 400
+codeFontSize = "0.85rem"
+headingFontSizes = ["2.35rem", "1.75rem", "1.35rem", "1.1rem", "0.95rem", "0.85rem"]
+headingFontWeights = [500, 500, 600, 600, 600, 500]
+metricValueFontSize = "1.85rem"
+metricValueFontWeight = 600
+
+# Crisp architectural geometry & generous whitespace
+baseRadius = "8px"
+buttonRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1.75rem"
+paddingBottom = "3rem"
+
+[theme.sidebar]
+backgroundColor = "#EFEFEB"
+secondaryBackgroundColor = "#E5E5E0"
+codeBackgroundColor = "#E5E5E0"
+codeTextColor = "#1B1C1E"
+textColor = "#1B1C1E"
+borderColor = "#D8D7D2"
+primaryColor = "#2B2D2F"
+linkColor = "#2B2D2F"
+paddingTop = "1.25rem"
+paddingBottom = "2rem"
+
+[browser]
+gatherUsageStats = false
